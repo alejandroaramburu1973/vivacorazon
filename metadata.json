@@ -1,0 +1,8 @@
+{
+  "name": "Remix Viva Corazón | Calzado Fit Antideslizante",
+  "description": "Calzado fit antideslizante, higiénico y enrollable para Pilates, Yoga, y viajes. Tus pies, siempre protegidos donde sea que vayas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
