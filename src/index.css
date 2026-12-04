@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    --bg-canvas: #EFEFE8;
+    --bg-sand: #EBE8DF;
+    --bg-card: #FAF9F5;
+    --ink-forest: #1A2822;
+    --ink-muted: #51615A;
+    --sage-soft: #DCE8E2;
+    --sage-mid: #8FA89C;
+    --coral-accent: #f58da6;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: #EFEFE8;
+    color: #1A2822;
+  }
+  
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom subtle organic botanical scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFEFE8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8C7BF;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8FA89C;
+}
