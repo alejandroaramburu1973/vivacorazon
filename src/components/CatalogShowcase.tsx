@@ -3,6 +3,8 @@ import { MODEL_SPECS, BASE_PRICES } from '../data/products';
 import { FootwearModel } from '../types';
 import { formatCurrency } from '../utils/orderCalculator';
 import { ZoomIn, Check, ArrowRight, Shield, Layers, Wind } from 'lucide-react';
+import fitiesMinimalImg from '../assets/images/product_fities_minimal_1794330050999.jpg';
+import butiesMinimalImg from '../assets/images/product_buties_minimal_1794330051875.jpg';
 
 interface CatalogShowcaseProps {
   onSelectModelToCustomize: (model: FootwearModel) => void;
@@ -33,7 +35,7 @@ export const CatalogShowcase: React.FC<CatalogShowcaseProps> = ({
       name: 'Fities',
       category: 'Corte bajo',
       price: BASE_PRICES.fities,
-      image: '/src/assets/images/product_fities_minimal_1794330050999.jpg',
+      image: fitiesMinimalImg,
       tagline: 'Ajuste anatómico + máxima sensibilidad en reformer',
       specs: MODEL_SPECS.fities,
       highlights: ['78 gramos', 'Grip hexagonal', 'Vivos elásticos anti-presión'],
@@ -43,7 +45,7 @@ export const CatalogShowcase: React.FC<CatalogShowcaseProps> = ({
       name: 'Buties',
       category: 'Media Botita',
       price: BASE_PRICES.buties,
-      image: '/src/assets/images/product_buties_minimal_1794330051875.jpg',
+      image: butiesMinimalImg,
       tagline: 'Cierre alto del tobillo, ideal para pisos muy fríos o alto tránsito, vuelos y relax',
       specs: MODEL_SPECS.buties,
       highlights: ['98 gramos', 'Cierre de tobillo suave', 'Barrera higiénica 360°'],

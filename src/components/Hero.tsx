@@ -11,6 +11,13 @@ import {
   getNextSlideIndex,
   getPrevSlideIndex,
 } from '../utils/heroCarousel';
+import heroPilatesImg from '../assets/images/hero_pilates_fities_burgundy_1794589655823.jpg';
+import heroViajesImg from '../assets/images/hero_travel_buties_cabin_1795196812104.jpg';
+
+const HERO_SLIDE_IMAGES: Record<'pilates' | 'viajes', string> = {
+  pilates: heroPilatesImg,
+  viajes: heroViajesImg,
+};
 
 interface HeroProps {
   onStartCustomizing: (model?: FootwearModel) => void;
@@ -120,7 +127,7 @@ export const Hero: React.FC<HeroProps> = ({
                 <div className="w-full h-full bg-gradient-to-br from-[#23342C] via-[#1A2822] to-[#3A4D43]" />
               ) : (
                 <img
-                  src={slide.imageSrc}
+                  src={HERO_SLIDE_IMAGES[slide.id] ?? slide.imageSrc}
                   alt={slide.imageAlt}
                   className={`w-full h-full object-cover ${slide.objectPosition}`}
                   loading={index === 0 ? 'eager' : 'lazy'}
