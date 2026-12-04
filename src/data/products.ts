@@ -169,7 +169,7 @@ export const PAYMENT_AND_SHIPPING = {
 };
 
 export const WHATSAPP_CONTACT = {
-  phone: '5491138492040',
-  displayPhone: '+54 9 11 3849-2040',
+  phone: '5491137701854',
+  displayPhone: '+54 9 11 3770-1854',
   instagram: '@vivacorazon.ok',
 };
